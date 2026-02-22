@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "835499042540",
+    "project_id": "login-91249",
+    "storage_bucket": "login-91249.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835499042540:android:09cf50bc0a4a2858ade7c9",
+        "android_client_info": {
+          "package_name": "com.example.zuntrabook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTrbKnsKTUugLku-MlfzEsP10NLXNLOWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
